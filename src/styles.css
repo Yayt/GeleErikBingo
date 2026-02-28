@@ -32,7 +32,7 @@ h1 {
   padding: clamp(4px, 1.5vw, 10px);
   min-height: clamp(48px, 10vw, 80px);
   font-weight: bold;
-  font-size: clamp(0.55rem, 1.6vw, 1.1rem);
+  font-size: clamp(0.6rem, 1.6vw, 1.1rem);
 
   border: clamp(2px, 0.4vw, 4px) saddlebrown dashed;
   border-radius: 8px;
